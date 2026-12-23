@@ -33,6 +33,58 @@
       "manifestSha256": "cbbba58bb3bd9601b9df73d67adecbcfd7d6a33e4336d850bd078f0a427a9662",
       "bytes": 2443960,
       "words": true
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "native": "मराठी",
+      "version": 2,
+      "minApp": 81,
+      "path": "packs/mr/2/",
+      "manifestSha256": "ee0a07f8f6ce10d85cb486415339d5af889d653e46130072e02b1e7b417532a9",
+      "bytes": 5064823,
+      "unpackedBytes": 25749331,
+      "words": true,
+      "roman": true
+    },
+    {
+      "code": "gu",
+      "name": "Gujarati",
+      "native": "ગુજરાતી",
+      "version": 2,
+      "minApp": 81,
+      "path": "packs/gu/2/",
+      "manifestSha256": "4959ea0fbf1f35d8d24cfe265f21d947e9460c0bd6309f6f6ff0d4d859537545",
+      "bytes": 2736713,
+      "unpackedBytes": 12388637,
+      "words": true,
+      "roman": true
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "native": "മലയാളം",
+      "version": 2,
+      "minApp": 81,
+      "path": "packs/ml/2/",
+      "manifestSha256": "9672503a6cdcc188dcc1959d2f1ddfd72c8938a344cb84a7b7beac493f591241",
+      "bytes": 1198004,
+      "unpackedBytes": 5174503,
+      "words": true,
+      "roman": true
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "native": "తెలుగు",
+      "version": 1,
+      "minApp": 81,
+      "path": "packs/te/1/",
+      "manifestSha256": "99ceccec7fbe836a2d3a40a10df6bd9109c278622aa68591c80b5dfa1eadd705",
+      "bytes": 1539587,
+      "unpackedBytes": 6331455,
+      "words": true,
+      "roman": true
     }
   ]
 }

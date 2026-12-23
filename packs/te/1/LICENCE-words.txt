@@ -1,0 +1,9 @@
+Telugu word list (words.tsv)
+
+How often Telugu words are used was counted from Telugu Wikipedia (CC BY-SA 4.0) and
+FrequencyWords by Hermit Dave (word counts from OpenSubtitles, CC BY-SA 4.0). How people spell
+Telugu words in English letters comes from AI4Bharat Aksharantar (CC BY 4.0 and CC0 1.0; see
+LICENCE-transliteration.txt). Converted to Pesu's word-list format with English-letter spelling
+keys. This word list is shared under CC BY-SA 4.0.
+
+Licence: https://creativecommons.org/licenses/by-sa/4.0/

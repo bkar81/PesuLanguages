@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "code": "gu",
+  "version": 2,
+  "minApp": 81,
+  "name": "Gujarati",
+  "native": "ગુજરાતી",
+  "keyLetter": "ગ",
+  "spaceLabel": "ગુજરાતી",
+  "script": {
+    "name": "Gujarati",
+    "ranges": [
+      "0A80-0AFF"
+    ]
+  },
+  "words": true,
+  "roman": true,
+  "files": [
+    {
+      "name": "layout.json",
+      "sha256": "84c22aedc1e3912e8b1625d19f655e244e347cdeaa6a1dd67bdeea15112ffdc0",
+      "bytes": 746
+    },
+    {
+      "name": "letters.json",
+      "sha256": "e8424ca07ecd57017f58834c38e8e705349080d2090dce649fb66e68b682ebb9",
+      "bytes": 373
+    },
+    {
+      "name": "keys.json",
+      "sha256": "04aac46760735dd3e575c09eb24218e8511e09621e26dc2f0c3b10e0fd263069",
+      "bytes": 135
+    },
+    {
+      "name": "words.tsv.gz",
+      "sha256": "6b0026b8728de5371055faec80876a8da6e2d5eae6300e26cfa74872a2a1bf77",
+      "bytes": 2726982,
+      "unpack": {
+        "name": "words.tsv",
+        "sha256": "4bbe80d8f49c811c4cb040893451a905ff3211d1e9196853ee751ba8c15fff43",
+        "bytes": 12378906
+      }
+    },
+    {
+      "name": "LICENCE-transliteration.txt",
+      "sha256": "c965c47b7c9157e676cceb4dd9302c301315a60b8c977c6075e9fb688b0fa079",
+      "bytes": 378
+    },
+    {
+      "name": "ATTRIBUTION-transliteration.txt",
+      "sha256": "dda7d9b764f4312467c4c2c8707d81f65a07a66f6b890907b0b02594e4c30cde",
+      "bytes": 1717
+    },
+    {
+      "name": "README-transliteration.txt",
+      "sha256": "c556a2a39d4f5f1166783f35a2d5f343644eafcc1fb826432168a2ddeb3c708a",
+      "bytes": 4614
+    }
+  ],
+  "credits": [
+    {
+      "what": "Gujarati transliteration data",
+      "author": "AI4Bharat Aksharantar",
+      "licence": "CC BY 4.0 and CC0 1.0",
+      "file": "LICENCE-transliteration.txt"
+    }
+  ]
+}

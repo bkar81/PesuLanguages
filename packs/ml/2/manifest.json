@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "code": "ml",
+  "version": 2,
+  "minApp": 81,
+  "name": "Malayalam",
+  "native": "മലയാളം",
+  "keyLetter": "മ",
+  "spaceLabel": "മലയാളം",
+  "script": {
+    "name": "Malayalam",
+    "ranges": [
+      "0D00-0D7F"
+    ]
+  },
+  "words": true,
+  "roman": true,
+  "files": [
+    {
+      "name": "layout.json",
+      "sha256": "819a5fa132659b5a773e078a54034e972821301ca6bedb28b145ed56a9ea3298",
+      "bytes": 804
+    },
+    {
+      "name": "letters.json",
+      "sha256": "415af451fac8231fef8ee7d8305780ed2ba10b79d03cac815bd612cf191d823f",
+      "bytes": 355
+    },
+    {
+      "name": "keys.json",
+      "sha256": "04aac46760735dd3e575c09eb24218e8511e09621e26dc2f0c3b10e0fd263069",
+      "bytes": 135
+    },
+    {
+      "name": "words.tsv.gz",
+      "sha256": "24c8137b512cece0ec0ab3f018a0b360e2bd308c7fdc9c8bdf2316eeff11209e",
+      "bytes": 1187409,
+      "unpack": {
+        "name": "words.tsv",
+        "sha256": "fb30066675bd037cc25045e94d824558c0d48458edff6ab045d0b3ff5bbd7de7",
+        "bytes": 5163908
+      }
+    },
+    {
+      "name": "LICENCE-transliteration.txt",
+      "sha256": "c965c47b7c9157e676cceb4dd9302c301315a60b8c977c6075e9fb688b0fa079",
+      "bytes": 378
+    },
+    {
+      "name": "ATTRIBUTION-transliteration.txt",
+      "sha256": "dda7d9b764f4312467c4c2c8707d81f65a07a66f6b890907b0b02594e4c30cde",
+      "bytes": 1717
+    },
+    {
+      "name": "README-transliteration.txt",
+      "sha256": "c556a2a39d4f5f1166783f35a2d5f343644eafcc1fb826432168a2ddeb3c708a",
+      "bytes": 4614
+    },
+    {
+      "name": "LICENCE-words.txt",
+      "sha256": "1e7d14ba6077c995def8702d8ce9ed5219f6e51648977f12a8ff274c5a0f3ee9",
+      "bytes": 492
+    }
+  ],
+  "credits": [
+    {
+      "what": "Malayalam word list",
+      "author": "Hermit Dave (FrequencyWords, from OpenSubtitles)",
+      "licence": "CC BY-SA 4.0",
+      "file": "LICENCE-words.txt"
+    },
+    {
+      "what": "Malayalam transliteration data",
+      "author": "AI4Bharat Aksharantar",
+      "licence": "CC BY 4.0 and CC0 1.0",
+      "file": "LICENCE-transliteration.txt"
+    }
+  ]
+}

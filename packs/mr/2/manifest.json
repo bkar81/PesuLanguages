@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "code": "mr",
+  "version": 2,
+  "minApp": 81,
+  "name": "Marathi",
+  "native": "मराठी",
+  "keyLetter": "म",
+  "spaceLabel": "मराठी",
+  "script": {
+    "name": "Devanagari",
+    "ranges": [
+      "0900-097F"
+    ]
+  },
+  "words": true,
+  "roman": true,
+  "files": [
+    {
+      "name": "layout.json",
+      "sha256": "e1f54304a3f14a3a45116090ca74a1af65d836108dc8ba5226a4cdb8acd77d48",
+      "bytes": 755
+    },
+    {
+      "name": "letters.json",
+      "sha256": "722b392107aedecbd6fe615d80e92552873720c98a0a988985f19bed9f2e3f0d",
+      "bytes": 390
+    },
+    {
+      "name": "keys.json",
+      "sha256": "04aac46760735dd3e575c09eb24218e8511e09621e26dc2f0c3b10e0fd263069",
+      "bytes": 135
+    },
+    {
+      "name": "words.tsv.gz",
+      "sha256": "6700f902ef1f275ad2d1d63c83a27bf2c2ec08da0c458ca9213a644e57a4a31d",
+      "bytes": 5055078,
+      "unpack": {
+        "name": "words.tsv",
+        "sha256": "3421ea4d8cff75ba91d27a4d7ba764ddc30789bfeb71def1ba2f844de93a18f6",
+        "bytes": 25739586
+      }
+    },
+    {
+      "name": "LICENCE-transliteration.txt",
+      "sha256": "c965c47b7c9157e676cceb4dd9302c301315a60b8c977c6075e9fb688b0fa079",
+      "bytes": 378
+    },
+    {
+      "name": "ATTRIBUTION-transliteration.txt",
+      "sha256": "dda7d9b764f4312467c4c2c8707d81f65a07a66f6b890907b0b02594e4c30cde",
+      "bytes": 1717
+    },
+    {
+      "name": "README-transliteration.txt",
+      "sha256": "c556a2a39d4f5f1166783f35a2d5f343644eafcc1fb826432168a2ddeb3c708a",
+      "bytes": 4614
+    }
+  ],
+  "credits": [
+    {
+      "what": "Marathi transliteration data",
+      "author": "AI4Bharat Aksharantar",
+      "licence": "CC BY 4.0 and CC0 1.0",
+      "file": "LICENCE-transliteration.txt"
+    }
+  ]
+}
