@@ -1,0 +1,6 @@
+Transliteration Data Credits
+
+Kannada transliteration data is derived from AI4Bharat Aksharantar.
+Source: https://huggingface.co/datasets/ai4bharat/Aksharantar
+Licences: https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/publicdomain/zero/1.0/
+Data has been cleaned, normalized, deduplicated and ranked for use in Pesu.

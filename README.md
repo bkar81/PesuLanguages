@@ -14,13 +14,14 @@ when you choose a language in Settings → Keyboard languages. Tamil and Hindi a
 | Gujarati (gu) | yes | yes (from 2) | yes (from 2) |
 | Malayalam (ml) | yes | yes (from 2) | yes |
 | Telugu (te) | yes | yes | yes |
+| Kannada (kn) | yes | yes | yes |
 
 ## Licences
 - Keyboard layouts and letter rules (`layout.json`, `letters.json`, `keys.json`, `manifest.json`):
   BYK · All Rights Reserved. For permission to reuse them, write to bkar.dev@gmail.com.
 - Word lists (`words.tsv.gz`, and `words.tsv` in Malayalam 1): each pack's `LICENCE-*.txt`
   names the sources and licences.
-  - Transliteration data (all four languages, from version 2 / Telugu 1): AI4Bharat Aksharantar,
+  - Transliteration data (all five languages, from version 2 / Telugu 1 / Kannada 1): AI4Bharat Aksharantar,
     CC BY 4.0 and CC0 1.0 (`LICENCE-transliteration.txt`, `ATTRIBUTION-transliteration.txt`,
     `README-transliteration.txt`).
   - Telugu and Malayalam word counts: CC BY-SA 4.0 (Telugu Wikipedia, FrequencyWords by

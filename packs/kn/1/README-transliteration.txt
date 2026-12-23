@@ -1,0 +1,14 @@
+PESU — KANNADA CLEANED TRANSLITERATION WORD LIST
+
+This package contains one complete cleaned Kannada word list, in two equivalent formats.
+integration/Kannada_Pesu_Word_List.tsv: UTF-8, tab separated, header roman, native, rank. Use this file in Pesu.
+provenance/Kannada_Transliteration_Cleaned.csv: UTF-8 with BOM, all the same rows and ranks, plus original sources and validation metadata.
+This release does not split the word lists into high-confidence and lower-confidence subsets. All accepted pairs are present in both formats. Keep original source and attribution records with release documentation.
+
+Character cleaning: NFC normalization; Roman lowercase ASCII single words; remove malformed or mixed-script words, repeated nonsense strings, incompatible adjacent vowel signs, impossible length ratios; deduplicate exact normalized Roman/native pairs.
+Pair selection: manually collected Aksharantar pairs retained if they pass structural filters; mined IndicCorp pairs must be accepted by the language's Hunspell dictionary/affix rules and be within the dataset's score threshold (-0.35). No extra high-confidence cutoff is applied to the final exported list. Non-accepted mined native forms are excluded; many are valid rare/inflected words, so the list is not comprehensive. A few unchecked alternate spellings for independently curated common inputs were excluded. All retained alternatives remain in the list.
+Rank: separately authored common seeds first, then manual pairs with spellcheck support, then manual pairs without spellcheck support, then mined pairs sorted by score. Original model log scores are not probabilities and are not APK-derived. Rank is per exact Roman input, not global frequency. Source_occurrences is the count of normalized source records contributing to a pair; not actual typing frequency.
+Quality flags are metadata, not separate subsets. A native spellcheck is not proof of an accurate Roman/native pairing. Manual/native-unconfirmed entries can be legitimate names, loanwords, or inflections. Neither score nor spellcheck guarantees that every mapping is correct. No human linguist manually reviewed the complete list. The prepared data is suitable for integration testing; test common, colloquial, inflected, and ambiguous forms before releasing. There may be other incorrect forms and omissions.
+
+Integration: read UTF-8 TSV, skip first header, split lines by tab. Group or index by roman. Lowercase / NFC normalize user input. For an exact key, return native alternatives in ascending rank. A prefix lookup can autocomplete Roman keys. The data is a word dictionary, not a complete transliteration algorithm; use a generative fallback for unseen inputs. Use a disk-backed indexed store for large files rather than loading every row into RAM.
+See ATTRIBUTION.txt for credits and source-license details.

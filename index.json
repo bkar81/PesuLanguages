@@ -85,6 +85,19 @@
       "unpackedBytes": 6331455,
       "words": true,
       "roman": true
+    },
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "native": "ಕನ್ನಡ",
+      "version": 1,
+      "minApp": 81,
+      "path": "packs/kn/1/",
+      "manifestSha256": "766b0f3284cc8298498d7d12d177b5a012b7b0f8d53daba620bbf9624d39a15b",
+      "bytes": 1076103,
+      "unpackedBytes": 5520864,
+      "words": true,
+      "roman": true
     }
   ]
 }

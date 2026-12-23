@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "code": "kn",
+  "version": 1,
+  "minApp": 81,
+  "name": "Kannada",
+  "native": "ಕನ್ನಡ",
+  "keyLetter": "ಕ",
+  "spaceLabel": "ಕನ್ನಡ",
+  "script": {
+    "name": "Kannada",
+    "ranges": [
+      "0C80-0CFF"
+    ]
+  },
+  "words": true,
+  "roman": true,
+  "files": [
+    {
+      "name": "layout.json",
+      "sha256": "eb4c27371be48f0cbb600761390f33740d6d6026c301213e98b8406447457e85",
+      "bytes": 750
+    },
+    {
+      "name": "letters.json",
+      "sha256": "cdda3927da899dbf90a0e0da6ac24be59f310e15c001834856fcda3693b038e5",
+      "bytes": 365
+    },
+    {
+      "name": "keys.json",
+      "sha256": "04aac46760735dd3e575c09eb24218e8511e09621e26dc2f0c3b10e0fd263069",
+      "bytes": 135
+    },
+    {
+      "name": "words.tsv.gz",
+      "sha256": "e2e20dc86ebd943afcd216620c8962de4864ea3502344615af47629e5fdd0c83",
+      "bytes": 1067905,
+      "unpack": {
+        "name": "words.tsv",
+        "sha256": "954aa0f7474da2589da99cd4a71d54c27750d65747a49cfe81ce53ba051054a5",
+        "bytes": 5512666
+      }
+    },
+    {
+      "name": "LICENCE-transliteration.txt",
+      "sha256": "f631bc7f389a4ab061ab9873c800ae5d3cb8bd27676da759b4bb52a4feea89b1",
+      "bytes": 346
+    },
+    {
+      "name": "ATTRIBUTION-transliteration.txt",
+      "sha256": "b665e27071acb9069cc990fc770100cb9bd7ee64e1371398e07051aa70dab654",
+      "bytes": 1999
+    },
+    {
+      "name": "README-transliteration.txt",
+      "sha256": "f91cc48c2138c422da6bf08e94561ce0a13e40e20ebaf55ca08ea6e106ee0b0d",
+      "bytes": 2851
+    }
+  ],
+  "credits": [
+    {
+      "what": "Kannada transliteration data",
+      "author": "AI4Bharat Aksharantar",
+      "licence": "CC BY 4.0 and CC0 1.0",
+      "file": "LICENCE-transliteration.txt"
+    }
+  ]
+}

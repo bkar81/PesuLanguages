@@ -1,0 +1,19 @@
+PRIMARY SOURCE AND ATTRIBUTION
+
+AI4Bharat Aksharantar (2022), "Aksharantar: Towards Building Open Transliteration Tools for the Next Billion Users", Yash Madhani et al.
+Dataset: https://huggingface.co/datasets/ai4bharat/Aksharantar
+Dataset revision: e418c1fc928d9f5393af33268472cf20c1891be8
+Official page: https://indicnlp.ai4bharat.org/aksharantar/
+Paper: https://arxiv.org/abs/2205.03018
+The dataset card states that manually collected data uses CC BY and mined data packaging uses CC0. It expressly disclaims ownership of the underlying source texts. Preserve attribution, the per-row provenance tags, and review specific upstream rights before distributing.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Source tags retained here: AK-Freq, AK-NEI, AK-NEF, AK-Uni/AK-UNI and IndicCorp. Samanantar provenance is excluded conservatively because the Samanantar corpus itself is labelled CC BY-NC 4.0 (https://huggingface.co/datasets/ai4bharat/samanantar). Dakshina, Wikidata and Existing source tags are excluded from this main package. No APK-derived data, proprietary transliteration model, or APK score/rank was used. A small independent assistant-curated everyday vocabulary (Pesu_independent_common_seed) is also included, with priority rank and source tag; all seeds tested for rank 1.
+Spell-check source used only to validate native forms; dictionary files are not distributed in this package:
+Kannada: https://github.com/LibreOffice/dictionaries/tree/master/kn_IN
+
+Suggested Pesu Credits & Licences entry:
+Kannada transliteration pairs adapted from AI4Bharat Aksharantar (Madhani et al., 2022).
+Dataset: https://huggingface.co/datasets/ai4bharat/Aksharantar
+Manually collected data: CC BY 4.0; mined dataset packaging: CC0 1.0, subject to upstream source rights.
+Adaptations: Unicode normalization, noise and source filtering, spell-check validation, deduplication, ranking, and independent common vocabulary additions. 
