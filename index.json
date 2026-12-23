@@ -93,9 +93,9 @@
       "version": 1,
       "minApp": 81,
       "path": "packs/kn/1/",
-      "manifestSha256": "766b0f3284cc8298498d7d12d177b5a012b7b0f8d53daba620bbf9624d39a15b",
-      "bytes": 1076103,
-      "unpackedBytes": 5520864,
+      "manifestSha256": "2d6a726dbe761ccad4c70d8840ecd1007203c52c73440d872c165f02e87fb585",
+      "bytes": 1076135,
+      "unpackedBytes": 5520896,
       "words": true,
       "roman": true
     }

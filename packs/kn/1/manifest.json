@@ -18,13 +18,13 @@
   "files": [
     {
       "name": "layout.json",
-      "sha256": "eb4c27371be48f0cbb600761390f33740d6d6026c301213e98b8406447457e85",
-      "bytes": 750
+      "sha256": "095c964de3fca2cfa34f567084613c72901bc2b21f33a00abc2785e9cd3c3266",
+      "bytes": 764
     },
     {
       "name": "letters.json",
-      "sha256": "cdda3927da899dbf90a0e0da6ac24be59f310e15c001834856fcda3693b038e5",
-      "bytes": 365
+      "sha256": "85622c17a95eb30f17951026a1b5dd3c79e3f413fffe9e482c916579bdc6d9b9",
+      "bytes": 383
     },
     {
       "name": "keys.json",

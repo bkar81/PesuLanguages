@@ -6,6 +6,7 @@
   "virama": "್",
   "afterConsonant": "consonant+sign",
   "signs": {
+    "ಅ": "್",
     "ಆ": "ಾ",
     "ಇ": "ಿ",
     "ಈ": "ೀ",
