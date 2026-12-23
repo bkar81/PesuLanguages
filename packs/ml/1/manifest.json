@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "code": "ml",
+  "version": 1,
+  "minApp": 80,
+  "name": "Malayalam",
+  "native": "മലയാളം",
+  "keyLetter": "മ",
+  "spaceLabel": "മലയാളം",
+  "script": {
+    "name": "Malayalam",
+    "ranges": [
+      "0D00-0D7F"
+    ]
+  },
+  "words": true,
+  "files": [
+    {
+      "name": "layout.json",
+      "sha256": "819a5fa132659b5a773e078a54034e972821301ca6bedb28b145ed56a9ea3298",
+      "bytes": 804
+    },
+    {
+      "name": "letters.json",
+      "sha256": "415af451fac8231fef8ee7d8305780ed2ba10b79d03cac815bd612cf191d823f",
+      "bytes": 355
+    },
+    {
+      "name": "keys.json",
+      "sha256": "04aac46760735dd3e575c09eb24218e8511e09621e26dc2f0c3b10e0fd263069",
+      "bytes": 135
+    },
+    {
+      "name": "words.tsv",
+      "sha256": "28adb4262d184e1a88284474764c4624d9bc9403ff5e1b8cb632ca4c0cb71597",
+      "bytes": 2440860
+    },
+    {
+      "name": "LICENCE-words.txt",
+      "sha256": "77c983dab488207b1438c89da40d8fb2f5f320287d42d172721d0425dfcd4504",
+      "bytes": 569
+    }
+  ],
+  "credits": [
+    {
+      "what": "Malayalam word list",
+      "author": "Hermit Dave (FrequencyWords, from OpenSubtitles)",
+      "licence": "CC BY-SA 4.0",
+      "file": "LICENCE-words.txt"
+    }
+  ]
+}

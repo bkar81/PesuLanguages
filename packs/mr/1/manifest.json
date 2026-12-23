@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "code": "mr",
+  "version": 1,
+  "minApp": 80,
+  "name": "Marathi",
+  "native": "मराठी",
+  "keyLetter": "म",
+  "spaceLabel": "मराठी",
+  "script": {
+    "name": "Devanagari",
+    "ranges": [
+      "0900-097F"
+    ]
+  },
+  "words": false,
+  "files": [
+    {
+      "name": "layout.json",
+      "sha256": "e1f54304a3f14a3a45116090ca74a1af65d836108dc8ba5226a4cdb8acd77d48",
+      "bytes": 755
+    },
+    {
+      "name": "letters.json",
+      "sha256": "722b392107aedecbd6fe615d80e92552873720c98a0a988985f19bed9f2e3f0d",
+      "bytes": 390
+    }
+  ],
+  "credits": []
+}

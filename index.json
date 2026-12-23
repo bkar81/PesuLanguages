@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "native": "मराठी",
+      "version": 1,
+      "minApp": 80,
+      "path": "packs/mr/1/",
+      "manifestSha256": "5a5f50afdf1585505941fdf95d8ebe8d96e1240851469500286b18b44c4f45b1",
+      "bytes": 1748,
+      "words": false
+    },
+    {
+      "code": "gu",
+      "name": "Gujarati",
+      "native": "ગુજરાતી",
+      "version": 1,
+      "minApp": 80,
+      "path": "packs/gu/1/",
+      "manifestSha256": "31f6aee17c491c9a70fcad03f8f2f11c5bb41c66a4e17d6130fe1ad164b9c6fd",
+      "bytes": 1733,
+      "words": false
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "native": "മലയാളം",
+      "version": 1,
+      "minApp": 80,
+      "path": "packs/ml/1/",
+      "manifestSha256": "cbbba58bb3bd9601b9df73d67adecbcfd7d6a33e4336d850bd078f0a427a9662",
+      "bytes": 2443960,
+      "words": true
+    }
+  ]
+}

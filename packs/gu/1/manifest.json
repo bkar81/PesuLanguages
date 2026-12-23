@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "code": "gu",
+  "version": 1,
+  "minApp": 80,
+  "name": "Gujarati",
+  "native": "ગુજરાતી",
+  "keyLetter": "ગ",
+  "spaceLabel": "ગુજરાતી",
+  "script": {
+    "name": "Gujarati",
+    "ranges": [
+      "0A80-0AFF"
+    ]
+  },
+  "words": false,
+  "files": [
+    {
+      "name": "layout.json",
+      "sha256": "84c22aedc1e3912e8b1625d19f655e244e347cdeaa6a1dd67bdeea15112ffdc0",
+      "bytes": 746
+    },
+    {
+      "name": "letters.json",
+      "sha256": "e8424ca07ecd57017f58834c38e8e705349080d2090dce649fb66e68b682ebb9",
+      "bytes": 373
+    }
+  ],
+  "credits": []
+}
